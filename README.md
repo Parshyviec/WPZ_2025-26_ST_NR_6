@@ -14,8 +14,8 @@ Danych ani wytrenowanych modeli nie ma w repozytorium, więc przed pierwszym uru
 ## 1. Pobierz projekt
 
 ```
-git clone https://github.com/Parshyviec/rozpoznawanie_pojazdow.git
-cd rozpoznawanie_pojazdow
+git clone https://github.com/Parshyviec/WPZ_2025-26_ST_NR_6.git
+cd WPZ_2025-26_ST_NR_6
 ```
 
 ## 2. Utwórz środowisko wirtualne
@@ -91,4 +91,3 @@ Aplikacja sama wczytuje model `models/best.pt`. Inny model wskażesz parametrem,
 | `predict.py` | rozpoznanie zdjęć z wiersza poleceń | `python predict.py zdjecie.jpg --model models/best.pt` |
 
 Opis parametrów każdego skryptu: `python <skrypt>.py --help`.
-
